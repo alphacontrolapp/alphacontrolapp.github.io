@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Alpha Control</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #0f0f0f;
+      --muted: #666;
+      --link: #0a7d40;
+      --rule: #e6e6e6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0a0a;
+        --fg: #f2f2f2;
+        --muted: #aaa;
+        --link: #5fd699;
+        --rule: #222;
+      }
+    }
+    html, body { background: var(--bg); color: var(--fg); }
+    body {
+      margin: 0;
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      padding: 48px 24px 96px;
+      max-width: 720px;
+      margin-inline: auto;
+    }
+    h1 { font: 700 34px/1.15 -apple-system; margin: 0 0 8px; letter-spacing: -0.02em; }
+    p.lead { color: var(--muted); margin: 0 0 32px; }
+    nav ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+    nav li { border-bottom: 1px solid var(--rule); }
+    nav a {
+      display: block;
+      padding: 18px 0;
+      color: var(--link);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Alpha Control</h1>
+  <p class="lead">Independent companion app for the Selana Alpha e-step.</p>
+  <nav>
+    <ul>
+      <li><a href="/privacy">Privacy policy</a></li>
+      <li><a href="/terms">Terms of use</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+  </nav>
+  <footer>
+    Alpha Control is not affiliated with GoTulip B.V. or Selana.
+  </footer>
+</body>
+</html>

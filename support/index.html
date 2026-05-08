@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Alpha Control — Support</title>
+  <style>
+    :root { --bg:#fff; --fg:#0f0f0f; --muted:#666; --link:#0a7d40; --rule:#e6e6e6; --card:#f5f5f5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0a0a0a; --fg:#f2f2f2; --muted:#aaa; --link:#5fd699; --rule:#222; --card:#161616; }
+    }
+    html, body { background: var(--bg); color: var(--fg); }
+    body { margin:0; font:17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; padding:48px 24px 96px; max-width:720px; margin-inline:auto; }
+    h1 { font:700 32px/1.2 -apple-system; margin:0 0 8px; letter-spacing:-0.02em; }
+    h2 { font:600 20px/1.25 -apple-system; margin:32px 0 12px; }
+    p, ul, li, dl { margin:0 0 12px; }
+    ul { padding-left:20px; }
+    dl { display:grid; grid-template-columns: max-content 1fr; gap:8px 16px; }
+    dt { color: var(--muted); }
+    a { color: var(--link); }
+    .meta { color: var(--muted); margin:0 0 24px; font-size:14px; }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 24px 0;
+    }
+    .back { display:inline-block; margin-top:32px; color: var(--link); text-decoration:none; }
+    .back:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>Support</h1>
+  <p class="meta">Need help with Alpha Control? Start here.</p>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email <a href="mailto:alphacontrolapps@proton.me">alphacontrolapps@proton.me</a> with:</p>
+    <ul>
+      <li>What you tried (which button, in which screen)</li>
+      <li>What happened vs what you expected</li>
+      <li>App version (Settings → bottom of the screen)</li>
+      <li>iOS version + iPhone model</li>
+    </ul>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <h2>The app shows "Disconnected" when I open it</h2>
+  <p>iOS suspends wireless connections in the background after a while. The app reconnects automatically when you foreground it. The status pill should turn green within a few seconds. If it stays disconnected, tap the green Connect button.</p>
+
+  <h2>The "Slide to lock" pill doesn't fire when I tap it</h2>
+  <p>That's on purpose. Locking the scooter while you're riding stops the motor, so the slide gesture prevents accidental taps. Drag the orange knob across the pill to confirm.</p>
+
+  <h2>I forgot which NFC card I paired</h2>
+  <p>Open <em>Settings → NFC card</em>. The card's identifier is shown there. Tap Replace to pair a new card. The old card stops working when the new one is registered.</p>
+
+  <h2>Background notifications didn't fire</h2>
+  <p>iOS decides when apps wake in the background, usually a few times a day. If you missed an alert, the scooter's state probably changed during a window where iOS didn't wake the app. The live status in the app is always accurate when you open it.</p>
+
+  <h2>Reporting a bug</h2>
+  <p>If you can reproduce a problem, send an email with a short description, a screenshot or screen recording if you have one, your iPhone model, and your iOS version. Replies usually come within a few days.</p>
+
+  <a class="back" href="/">← Back to Alpha Control</a>
+</body>
+</html>
